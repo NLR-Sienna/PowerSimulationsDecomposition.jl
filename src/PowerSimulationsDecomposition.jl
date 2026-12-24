@@ -16,7 +16,7 @@ import JuMP
 import Dates
 import MPI
 import MathOptInterface
-import DataStructures: OrderedDict, SortedDict
+import OrderedCollections: OrderedDict
 
 const PSI = PowerSimulations
 const PSY = PowerSystems

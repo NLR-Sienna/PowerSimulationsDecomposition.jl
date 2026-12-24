@@ -3,6 +3,9 @@
 Use a branch from `main`, preserve unrelated/staged changes, and inspect
 `Project.toml`, the active manifest, source, tests, and workflows before editing.
 The dependency upgrade targets PSI 0.38.5 or a compatible patch release.
+OrderedCollections is pinned to 1.8.2 because PSI 0.38.5 relies on converting a
+`Dict` to an `OrderedDict` during model builds, and OrderedCollections 2 rejects
+that conversion.
 Check extension compatibility against the resolved released source; do not
 substitute a neighboring development checkout.
 
@@ -60,6 +63,24 @@ See [Build documentation locally](#Build-documentation-locally) for details.
 Record commands, Julia/package versions, outcomes, and any unverified checks in
 the PR. Formatting, passing model tests, and an HTML build verify different
 surfaces; none substitutes for the others.
+
+## CI coverage
+
+Main CI publishes the Linux job's coverage on the latest stable Julia 1.x to
+[Codecov](https://app.codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl).
+Pull request CI runs the tests without uploading coverage.
+
+1. In Codecov, activate the repository if needed and obtain its upload token.
+   In GitHub, add it as the repository secret `CODECOV_TOKEN` under **Settings >
+   Secrets and variables > Actions**. Do not paste the token into source or logs.
+2. In GitHub Actions, enable **Main - CI** if it is disabled. Once the coverage
+   workflow is on `main`, select **Run workflow** with the `main` branch.
+3. Check that the stable Ubuntu job's Codecov upload succeeds and that the
+   Codecov dashboard shows coverage for the run's commit on `main`. The README
+   badge will show coverage after Codecov processes the report.
+
+Without the secret, the coverage step emits a warning and skips the upload.
+If a configured upload fails, the job fails.
 
 ## Build documentation locally
 
