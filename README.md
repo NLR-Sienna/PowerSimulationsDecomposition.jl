@@ -1,10 +1,19 @@
 # PowerSimulationsDecomposition.jl
 
-[![Main - CI](https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/actions/workflows/main-tests.yml/badge.svg?branch=main)](https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/actions/workflows/main-tests.yml)
-[![codecov](https://codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl)
-[![Documentation](https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/actions/workflows/docs.yml/badge.svg)](https://nlr-sienna.github.io/PowerSimulationsDecomposition.jl/dev/)
-[![Community](https://img.shields.io/badge/community-Sienna-sienna.svg?logo=github)](https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/issues)
-[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjuliapkgstats.com%2Fapi%2Fv1%2Ftotal_downloads%2FPowerSimulationsDecomposition&query=total_requests&label=Downloads)](https://juliapkgstats.com/api/v1/total_downloads/PowerSimulationsDecomposition)
+| **Documentation** | **Build Status** |
+|:---:|:---:|
+| [![Central Sienna docs][docs-sienna-img]][docs-sienna-url] [![Stable docs][docs-stable-img]][docs-stable-url] [![Development docs][docs-dev-img]][docs-dev-url] | [![Main - CI][ci-img]][ci-url] [![Core test coverage][coverage-img]][coverage-url] |
+
+[docs-sienna-img]: https://img.shields.io/badge/Central_Sienna_docs-blue.svg
+[docs-sienna-url]: https://sienna-platform.github.io/Sienna/SiennaDocs/docs/build/index/
+[docs-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
+[docs-stable-url]: https://nlr-sienna.github.io/PowerSimulationsDecomposition.jl/stable/
+[docs-dev-img]: https://img.shields.io/badge/docs-dev-blue.svg
+[docs-dev-url]: https://nlr-sienna.github.io/PowerSimulationsDecomposition.jl/dev/
+[ci-img]: https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/actions/workflows/main-tests.yml/badge.svg?branch=main
+[ci-url]: https://github.com/NLR-Sienna/PowerSimulationsDecomposition.jl/actions/workflows/main-tests.yml
+[coverage-img]: https://codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl/branch/main/graph/badge.svg
+[coverage-url]: https://app.codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl
 
 `PowerSimulationsDecomposition.jl` extends
 [PowerSimulations.jl](https://github.com/Sienna-Platform/PowerSimulations.jl)
