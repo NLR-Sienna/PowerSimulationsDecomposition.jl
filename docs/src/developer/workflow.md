@@ -61,6 +61,24 @@ Record commands, Julia/package versions, outcomes, and any unverified checks in
 the PR. Formatting, passing model tests, and an HTML build verify different
 surfaces; none substitutes for the others.
 
+## CI coverage
+
+Main CI publishes the Linux job's coverage on the latest stable Julia 1.x to
+[Codecov](https://app.codecov.io/gh/NLR-Sienna/PowerSimulationsDecomposition.jl).
+Pull request CI runs the tests without uploading coverage.
+
+1. In Codecov, activate the repository if needed and obtain its upload token.
+   In GitHub, add it as the repository secret `CODECOV_TOKEN` under **Settings >
+   Secrets and variables > Actions**. Do not paste the token into source or logs.
+2. In GitHub Actions, enable **Main - CI** if it is disabled. Once the coverage
+   workflow is on `main`, select **Run workflow** with the `main` branch.
+3. Check that the stable Ubuntu job's Codecov upload succeeds and that the
+   Codecov dashboard shows coverage for the run's commit on `main`. The README
+   badge will show coverage after Codecov processes the report.
+
+Without the secret, the coverage step emits a warning and skips the upload.
+If a configured upload fails, the job fails.
+
 ## Build documentation locally
 
 From the repository root in PowerShell:
