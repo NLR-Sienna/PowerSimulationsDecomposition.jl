@@ -3,6 +3,9 @@
 Use a branch from `main`, preserve unrelated/staged changes, and inspect
 `Project.toml`, the active manifest, source, tests, and workflows before editing.
 The dependency upgrade targets PSI 0.38.5 or a compatible patch release.
+OrderedCollections is pinned to 1.8.2 because PSI 0.38.5 relies on converting a
+`Dict` to an `OrderedDict` during model builds, and OrderedCollections 2 rejects
+that conversion.
 Check extension compatibility against the resolved released source; do not
 substitute a neighboring development checkout.
 
